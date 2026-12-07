@@ -8,7 +8,7 @@ import streamlit as st
 st.set_page_config(page_title="Retail Sales Intelligence", page_icon="🛒", layout="wide")
 
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
-DATA_PATH = os.path.join(APP_DIR, "Sales_transactions_2022_2025.csv")
+DATA_PATH = os.path.join(APP_DIR, "Cleaned Sales_transactions_2022_2025.csv")
 
 RED, GREY, BLUE = "#ff2b2b", "#9aa0a6", "#7cc4ff"
 LINE_COLORS = ["#4aa3ff", "#ff6b6b", "#ffd166", "#06d6a0", "#c77dff", "#ff9f43", "#8ecae6"]
@@ -27,17 +27,7 @@ def canonical(s: pd.Series) -> pd.Series:
 def load_data(path) -> pd.DataFrame:
     df = pd.read_csv(path)
 
-    # --- cleaning (the raw file has duplicates, inconsistent spelling and a few invalid values)
-    df = df.drop_duplicates("Transaction_ID").copy()
-    df["Region"] = df["Region"].replace({"NRW": "North Rhine-Westphalia", "North East": "Northeast"})
-    for c in ["Customer_Gender", "Product_Category", "Payment_Method", "Order_Status",
-              "Region", "City", "Customer_Segment", "Sales_Channel", "Country",
-              "Product_Name", "Product_Subcategory", "Store_Name", "Shipping_Method"]:
-        df[c] = canonical(df[c]).fillna("Unknown")
-
-    df = df[df["Quantity"] > 0]
-    df.loc[~df["Discount_Percentage"].between(0, 100), "Discount_Percentage"] = np.nan
-    df.loc[~df["Customer_Age"].between(16, 90), "Customer_Age"] = np.nan
+  
 
     # --- derived columns
     df["Order_Date"] = pd.to_datetime(df["Order_Date"])
@@ -185,12 +175,19 @@ with tab_over:
             fig.update_xaxes(dtick=1)
             st.plotly_chart(style(fig, 330), width="stretch")
 
-    with st.container(border=True):
-        st.markdown("**Product sales over time**")
-        products = sorted(df["Product_Name"].unique())
+    a,b=st.columns([1,3])
+   
+    with a:
+      with st.container(border=True):
+      
+        products = df["Product_Name"].unique()
         top5 = df.groupby("Product_Name")["Sales_Amount"].sum().nlargest(5).index.tolist()
         chosen = st.multiselect("Select products", products, default=top5)
-        if chosen:
+    with b:
+        with st.container(border=True):   
+         st.markdown("**Product sales over time**")
+          
+         if chosen:
             pm = (
                 df[df["Product_Name"].isin(chosen)]
                 .groupby([pd.Grouper(key="Order_Date", freq="MS"), "Product_Name"])["Sales_Amount"]
@@ -200,7 +197,7 @@ with tab_over:
                           color_discrete_sequence=LINE_COLORS,
                           labels={"Order_Date": "", "Sales_Amount": "Revenue ($)", "Product_Name": "Product"})
             st.plotly_chart(style(fig, 340), width="stretch")
-        else:
+         else:
             st.info("Pick at least one product.", icon=":material/info:")
 
     a, b = st.columns(2)
@@ -213,7 +210,7 @@ with tab_over:
     with b:
         with st.container(border=True):
             st.markdown("**Revenue by day of week**")
-            order = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+            order = ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday","Friday"]
             dow = (df.assign(Day=df["Order_Date"].dt.day_name())
                    .groupby("Day")["Sales_Amount"].sum().reindex(order).reset_index())
             st.plotly_chart(bar(dow, "Day", "Sales_Amount",
@@ -224,13 +221,13 @@ with tab_prod:
     a, b = st.columns(2)
     with a:
         with st.container(border=True):
-            st.markdown("**Revenue by category (label = profit margin)**")
+            st.markdown("**Revenue by category**")
             cat = (df.groupby("Product_Category")
                    .agg(Revenue=("Sales_Amount", "sum"), Profit=("Profit", "sum")).reset_index())
             cat["Margin"] = cat["Profit"] / cat["Revenue"] * 100
             cat = cat.sort_values("Revenue")
             fig = px.bar(cat, x="Revenue", y="Product_Category", orientation="h",
-                         text=cat["Margin"].map(lambda v: f"{v:.1f}%"),
+                         
                          labels={"Revenue": "Revenue ($)", "Product_Category": ""})
             fig.update_traces(marker_color=BLUE, textposition="outside")
             st.plotly_chart(style(fig, 320, legend=False), width="stretch")
@@ -256,11 +253,23 @@ with tab_prod:
             st.plotly_chart(style(fig, 420), width="stretch")
     with b:
         with st.container(border=True):
-            st.markdown("**Revenue vs profit margin per product**")
-            fig = px.scatter(prod, x="Revenue", y="Margin", size="Units", hover_name="Product_Name",
-                             labels={"Revenue": "Revenue ($)", "Margin": "Profit margin (%)"})
-            fig.update_traces(marker_color=BLUE)
+            st.markdown("**Order value distribution by category**")
+            fig = px.box(df, x="Product_Category", y="Sales_Amount", color="Product_Category",
+                         log_y=True, color_discrete_sequence=LINE_COLORS,
+                         labels={"Product_Category": "", "Sales_Amount": "Sales amount per transaction ($, log scale)"})
+            fig.update_yaxes(tickvals=[10, 30, 100, 300, 1000, 3000, 10000],
+                             ticktext=["$10", "$30", "$100", "$300", "$1K", "$3K", "$10K"])
             st.plotly_chart(style(fig, 420, legend=False), width="stretch")
+
+    with st.container(border=True):
+            st.markdown("**Units per transaction**")
+         
+            fig = px.histogram(df, x="Quantity", nbins=11, labels={"Quantity": "Units per transaction"})
+            fig.update_traces(marker_color=RED)
+            fig.update_layout(yaxis_title="Transactions")
+            fig.update_xaxes(range=[0, max(df['Quantity'])+1],dtick=1)
+
+            st.plotly_chart(style(fig, 320, legend=False), width="stretch")            
 
 # ================================================================== CUSTOMERS & CHANNELS
 with tab_cust:
@@ -274,10 +283,10 @@ with tab_cust:
             st.plotly_chart(style(fig, 300), width="stretch")
     with b:
         with st.container(border=True):
-            st.markdown("**Customer segments (label = avg order value)**")
+            st.markdown("**Customer segments**")
             seg = (df.groupby("Customer_Segment")
                    .agg(Revenue=("Sales_Amount", "sum"), AOV=("Sales_Amount", "mean")).reset_index())
-            fig = px.bar(seg, x="Customer_Segment", y="Revenue", text=seg["AOV"].map(lambda v: f"AOV ${v:,.0f}"),
+            fig = px.bar(seg, x="Customer_Segment", y="Revenue",
                          labels={"Customer_Segment": "", "Revenue": "Revenue ($)"})
             fig.update_traces(marker_color=BLUE, textposition="outside")
             st.plotly_chart(style(fig, 300, legend=False), width="stretch")
@@ -381,6 +390,7 @@ with tab_disc:
         with st.container(border=True):
             st.markdown("**Avg delivery days by shipping method**")
             dl = df.groupby("Shipping_Method")["Delivery_Days"].mean().reset_index()
+            dl=dl[dl['Shipping_Method']!='Pickup']
             st.plotly_chart(bar(dl, "Shipping_Method", "Delivery_Days",
                                 labels={"Shipping_Method": "", "Delivery_Days": "Avg days"}), width="stretch")
 
