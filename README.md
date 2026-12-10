@@ -45,7 +45,7 @@ The project uses a retail sales dataset containing transaction-level information
 
 | Dataset Information | Details |
 |---|---|
-| Number of Columns | 40 |
+| Number of Columns | 36 |
 | Data Type | Structured Tabular Data |
 | Time Period | 2022–2025 |
 | Number of Rows | 18,045 |
@@ -149,7 +149,7 @@ The dataset contains the following groups of features:
 
 The project uses a SQL database containing **one main table** that stores the retail sales dataset.
 
-The table includes all 40 columns, covering transaction details, customer information, product and inventory data, financial records, promotions, and shipping and return information.
+The table includes all 36 columns, covering transaction details, customer information, product and inventory data, financial records, promotions, and shipping and return information.
 
 SQL queries are used to retrieve, filter, group, and aggregate the data to support the analysis and answer the project's business questions.
 
