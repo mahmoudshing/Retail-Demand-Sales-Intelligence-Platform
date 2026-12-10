@@ -35,6 +35,15 @@ def load_data(path) -> pd.DataFrame:
     df["Age_Group"] = pd.cut(df["Customer_Age"], [15, 24, 34, 44, 54, 64, 90],
                              labels=["16-24", "25-34", "35-44", "45-54", "55-64", "65+"])
     df["Returned"] = df["Return_Flag"].eq("Yes")
+    
+    df["Promotion_Code"] = df["Promotion_Code"].fillna("No_Promotion")
+
+    df["Customer_Age"] = df["Customer_Age"].fillna(df["Customer_Age"].median())
+    df["Inventory_Level"] = df["Inventory_Level"].fillna(df["Inventory_Level"].median())
+
+    for col in ["Customer_Gender", "Payment_Method"]:
+     df[col] = df[col].fillna("Unknown")
+
     return df
 
 
@@ -377,7 +386,7 @@ with tab_disc:
     with a:
         with st.container(border=True):
             st.markdown("**Return reasons**")
-            rs = df.loc[df["Returned"], "Return_Reason"].fillna("Not specified").value_counts().reset_index()
+            rs = df.loc[df["Returned"], "Return_Reason"].value_counts().reset_index()
             rs.columns = ["Reason", "Returns"]
             st.plotly_chart(bar(rs, "Reason", "Returns", labels={"Reason": ""}), width="stretch")
     with b:
