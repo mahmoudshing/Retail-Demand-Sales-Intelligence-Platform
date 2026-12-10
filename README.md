@@ -49,7 +49,7 @@ The project uses a retail sales dataset containing transaction-level information
 | Data Type | Structured Tabular Data |
 | Time Period | 2022–2025 |
 | Number of Rows | 18,045 |
-| Dataset Source | To be added |
+| Dataset Source | https://www.kaggle.com/datasets/danielsowah123/retail-sales-dataset |
 
 ### Dataset Features
 
