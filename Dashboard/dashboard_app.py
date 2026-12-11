@@ -15,13 +15,6 @@ LINE_COLORS = ["#4aa3ff", "#ff6b6b", "#ffd166", "#06d6a0", "#c77dff", "#ff9f43",
 
 
 # ------------------------------------------------------------------ helpers
-def canonical(s: pd.Series) -> pd.Series:
-    """Merge spelling variants ('credit card', 'CreditCard', ' PayPal ') into the most frequent spelling."""
-    s = s.astype("string").str.strip()
-    key = s.str.lower().str.replace(r"[\s_\-]+", "", regex=True)
-    best = s.groupby(key).agg(lambda x: x.value_counts().index[0])
-    return key.map(best)
-
 
 @st.cache_data
 def load_data(path) -> pd.DataFrame:
@@ -40,6 +33,7 @@ def load_data(path) -> pd.DataFrame:
 
     df["Customer_Age"] = df["Customer_Age"].fillna(df["Customer_Age"].median())
     df["Inventory_Level"] = df["Inventory_Level"].fillna(df["Inventory_Level"].median())
+    df=df[df['Discount_Percentage']<=100]
 
     for col in ["Customer_Gender", "Payment_Method"]:
      df[col] = df[col].fillna("Unknown")
