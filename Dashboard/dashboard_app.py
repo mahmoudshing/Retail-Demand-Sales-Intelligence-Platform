@@ -3,6 +3,7 @@ import os
 import numpy as np
 import pandas as pd
 import plotly.express as px
+import joblib
 import streamlit as st
 
 st.set_page_config(page_title="Retail Sales Intelligence", page_icon="🛒", layout="wide")
@@ -150,8 +151,8 @@ k2[5].metric("Top channel", best_ch, f"{best_ch_share:.1f}% of revenue", delta_c
 st.caption(f"Totals cover {df['Order_Date'].min():%b %Y} - {df['Order_Date'].max():%b %Y} (cancelled orders excluded). "
            f"Deltas compare {last_year} with {last_year - 1}.")
 
-tab_over, tab_prod, tab_cust, tab_disc = st.tabs(
-    ["Sales overview", "Products", "Customers & channels", "Discounts & returns"]
+tab_over, tab_prod, tab_cust, tab_disc,prediction_tab = st.tabs(
+    ["Sales overview", "Products", "Customers & channels", "Discounts & returns","Sales Prediction"]
 )
 
 # ================================================================== SALES OVERVIEW
@@ -400,3 +401,136 @@ with tab_disc:
 # ------------------------------------------------------------------ data
 with st.expander("Show dataset"):
     st.dataframe(df)
+
+#------------------------------------------ prediction tab
+with prediction_tab:
+    Model_file_path="Models/decision_tree_model.joblib"
+    _TITLE_COLS = ["Customer_Gender", "Product_Category", "Payment_Method", "City"]
+    _REPLACE = {
+        "Customer_Gender": {"Non Binary": "Non-binary", "Non-Binary": "Non-binary"},
+        "Payment_Method": {"Debitcard": "Debit Card", "Paypal": "PayPal"},
+        "Region": {"NRW": "North Rhine-Westphalia", "North East": "Northeast",
+                "British columbia": "British Columbia"},
+    }
+    _NUMERIC = ["Customer_Age", "Unit_Price", "Discount_Percentage", "Inventory_Level"]
+
+
+    @st.cache_resource
+    def load_model(path: str):
+        return joblib.load(path)
+
+
+    def model_features(model) -> list:
+        """Input columns the pipeline was trained on (read from the model itself)."""
+        if hasattr(model, "feature_names_in_"):
+            return list(model.feature_names_in_)
+        return list(model.named_steps["preprocessor"].feature_names_in_)
+
+
+    def prepare_features(raw: pd.DataFrame, features: list) -> pd.DataFrame:
+        """Apply the same cleaning as the notebook to the uploaded rows and return the model input."""
+        d = raw.copy()
+
+        # text columns: strip spaces, fix casing / known spelling variants
+        for col in d.columns:
+            if pd.api.types.is_object_dtype(d[col]) or pd.api.types.is_string_dtype(d[col]):
+                d[col] = d[col].astype("string").str.strip().astype(object)
+        for col in _TITLE_COLS:
+            if col in d:
+                d[col] = d[col].str.title()
+        for col, mapping in _REPLACE.items():
+            if col in d:
+                d[col] = d[col].replace(mapping)
+
+        for col in _NUMERIC:
+            if col in d:
+                d[col] = pd.to_numeric(d[col], errors="coerce")
+
+        # same missing-value rules as the notebook
+        if "Customer_Age" in d:
+            d.loc[(d["Customer_Age"] < 18) | (d["Customer_Age"] > 100), "Customer_Age"] = np.nan
+            d["Customer_Age"] = d["Customer_Age"].fillna(d["Customer_Age"].median())
+        if "Inventory_Level" in d:
+            d["Inventory_Level"] = d["Inventory_Level"].fillna(d["Inventory_Level"].median())
+        if "Promotion_Code" in d:
+            d["Promotion_Code"] = d["Promotion_Code"].fillna("No_Promotion")
+        for col in ["Customer_Gender", "Payment_Method"]:
+            if col in d:
+                d[col] = d[col].fillna("Unknown")
+
+        return d[features]
+
+
+    def predict_table(df: pd.DataFrame, model):
+        """Return (table, skipped). table has exactly two columns: Transaction, Predicted Sales Amount."""
+        features = model_features(model)
+        missing = [c for c in features if c not in df.columns]
+        if missing:
+            raise ValueError("Missing required columns: " + ", ".join(missing))
+
+        X = prepare_features(df, features)
+        usable = X.notna().all(axis=1)          # rows we can still not score (e.g. no Unit_Price) are skipped
+        preds = model.predict(X[usable])
+
+        if "Transaction_ID" in raw.columns:
+            ids = df.loc[usable, "Transaction_ID"].astype(str).to_numpy()
+        else:
+            ids = (df.index[usable] + 1).astype(str).to_numpy()   # fall back to the row number
+
+        table = pd.DataFrame({"Transaction": ids, "Predicted Sales Amount": np.round(preds, 2)})
+        return table, int((~usable).sum())
+
+
+    def render_prediction_tab(app_dir: str):
+        st.markdown("**Predict the sales amount of new transactions**")
+        st.caption("Upload a CSV of transactions. The tuned Decision Tree model predicts the sales amount "
+                "of each transaction and adds them up.")
+        project_dir = os.path.dirname(app_dir)   
+        model_path = os.path.join(project_dir, "Models", "decision_tree_model.joblib")
+        if not os.path.exists(model_path):
+            st.error(f"Model file `{model_path}` was not found. Run the last cell of the machine "
+                     "learning notebook to export it, then place it in that folder.",
+                     icon=":material/error:")
+            return
+        model = load_model(model_path)
+        features = model_features(model)
+
+        with st.container(border=True):
+            file = st.file_uploader("Upload the transactions to predict (CSV)", type="csv")
+            with st.expander("Columns the file must contain"):
+                st.code(", ".join(features))
+                st.caption("`Transaction_ID` is optional (row numbers are used if it is missing). "
+                        "Extra columns are ignored.")
+
+        if file is None:
+            st.info("Upload a CSV file to see the predictions.", icon=":material/upload_file:")
+            return
+
+        try:
+            raw = pd.read_csv(file)
+            table, skipped = predict_table(raw, model)
+        except Exception as e:
+            st.error(str(e), icon=":material/error:")
+            return
+
+        if skipped:
+            st.warning(f"{skipped:,} row(s) were skipped because a required value (e.g. Unit_Price or "
+                    "Discount_Percentage) is missing.", icon=":material/warning:")
+
+        left, right = st.columns([3, 2])
+        with left:
+            with st.container(border=True):
+                st.markdown("**Predicted sales amount per transaction**")
+                st.dataframe(
+                    table, hide_index=True, width="stretch", height=400,
+                    column_config={"Predicted Sales Amount": st.column_config.NumberColumn(format="$%.2f")},
+                )
+        with right:
+            with st.container(border=True):
+                st.markdown("**Total predicted sales amount**")
+                st.metric("Total", f"${table['Predicted Sales Amount'].sum():,.2f}", label_visibility="collapsed")
+                st.caption(f"Across {len(table):,} transactions.")
+
+    render_prediction_tab(APP_DIR)
+
+        

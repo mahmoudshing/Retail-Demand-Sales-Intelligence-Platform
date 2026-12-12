@@ -1,0 +1,201 @@
+Transaction_ID,Customer_Gender,Customer_Segment,Sales_Channel,Store_ID,Country,Region,City,Product_Category,Product_Subcategory,Payment_Method,Shipping_Method,Promotion_Code,Customer_Age,Unit_Price,Discount_Percentage,Inventory_Level,Quantity,Sales_Amount
+T03000001,Female,Corporate,B2B Portal,CHI-01,United States,Midwest,Chicago,Furniture,Office Furniture,Cash,Standard,,60.0,200.02,0.0,165.0,2,400.04
+T03000002,Male,Returning Customer,Online,VAN-01,Canada,British Columbia,Vancouver,Electronics,Audio,Cash,Pickup,,62.0,235.72,10.0,299.0,1,212.15
+T03000003,Female,Consumer,Mobile App,TOR-01,Canada,Ontario,Toronto,Electronics,Cameras,Debit Card,Standard,SPRING15,53.0,419.9,15.0,295.0,1,356.92
+T03000004,Male,Consumer,In-Store,LA-01,United States,West,Los Angeles,Electronics,Monitors,Debit Card,Pickup,SPRING15,47.0,475.06,5.0,278.0,1,451.31
+T03000005,Female,Consumer,Mobile App,LON-01,United Kingdom,England,London,Electronics,Cameras,Credit Card,Pickup,VALENTINE20,67.0,461.39,20.0,60.0,2,738.22
+T03000006,Non-binary,Consumer,Mobile App,VAN-01,Canada,British Columbia,Vancouver,Electronics,Laptops,Debit Card,Overnight,SAVE10,27.0,1523.9,0.0,54.0,3,4571.7
+T03000007,Male,Consumer,B2B Portal,NYC-01,United States,Northeast,New York,Furniture,Office Furniture,Credit Card,Standard,BLACKFRIDAY25,53.0,559.67,5.0,174.0,1,531.69
+T03000008,Male,Small Business,Online,MUC-01,Germany,Bavaria,Munich,Office Supplies,Printers,Credit Card,Standard,,30.0,159.23,10.0,212.0,2,286.61
+T03000009,Female,New Customer,In-Store,MUC-01,Germany,Bavaria,Munich,Furniture,Office Furniture,Credit Card,Standard,SPRING15,55.0,141.98,20.0,130.0,3,340.75
+T03000010,Male,Consumer,B2B Portal,AUS-01,United States,South,Austin,Electronics,Laptops,Cash,Overnight,BACK2WORK,39.0,1320.6,5.0,277.0,1,1254.57
+T03000011,Male,New Customer,B2B Portal,LON-01,United Kingdom,England,London,Electronics,Accessories,Gift Card,Pickup,SUMMER10,42.0,48.92,5.0,92.0,1,46.47
+T03000012,Male,Returning Customer,Online,LON-01,United Kingdom,England,London,Electronics,Accessories,Credit Card,Standard,BACK2WORK,37.0,47.3,0.0,137.0,4,189.2
+T03000013,Male,Corporate,B2B Portal,LA-01,United States,West,Los Angeles,Electronics,Tablets,Credit Card,Pickup,SAVE10,52.0,796.93,5.0,44.0,5,3785.42
+T03000014,Female,Consumer,In-Store,AUS-01,United States,South,Austin,Electronics,Audio,Credit Card,Pickup,,21.0,166.99,5.0,204.0,4,634.56
+T03000015,Female,Consumer,Online,PAR-01,France,Ile-de-France,Paris,Furniture,Office Furniture,Credit Card,Overnight,BLACKFRIDAY25,62.0,368.34,20.0,298.0,1,294.67
+T03000016,Male,Corporate,Mobile App,PAR-01,France,Ile-de-France,Paris,Electronics,Accessories,Credit Card,Pickup,,41.0,47.96,15.0,390.0,3,122.3
+T03000017,Male,Consumer,In-Store,SYD-01,Australia,New South Wales,Sydney,Furniture,Office Furniture,Debit Card,Pickup,,74.0,344.57,10.0,100.0,2,620.23
+T03000018,Female,Consumer,In-Store,MUC-01,Germany,Bavaria,Munich,Furniture,Office Furniture,Debit Card,Pickup,,44.0,317.21,20.0,256.0,1,253.77
+T03000019,Male,Corporate,In-Store,CHI-01,United States,Midwest,Chicago,Electronics,Tablets,Debit Card,Standard,,25.0,362.63,0.0,25.0,2,725.26
+T03000020,Female,Returning Customer,In-Store,SYD-01,Australia,New South Wales,Sydney,Furniture,Office Furniture,Credit Card,Standard,,34.0,255.37,10.0,203.0,5,1149.16
+T03000021,Male,Consumer,Online,LA-01,United States,West,Los Angeles,Furniture,Storage,PayPal,Pickup,,44.0,81.36,5.0,354.0,4,309.17
+T03000022,Male,Consumer,Online,LA-01,United States,West,Los Angeles,Electronics,Monitors,Credit Card,Standard,,40.0,234.31,10.0,31.0,2,421.76
+T03000023,Female,New Customer,Mobile App,CHI-01,United States,Midwest,Chicago,Electronics,Cameras,Credit Card,Standard,SAVE10,33.0,1071.97,0.0,155.0,1,1071.97
+T03000024,Male,Consumer,In-Store,NYC-01,United States,Northeast,New York,Electronics,Audio,Debit Card,Overnight,BLACKFRIDAY25,37.0,67.5,5.0,52.0,4,256.5
+T03000025,Female,Returning Customer,In-Store,NYC-01,United States,Northeast,New York,Electronics,Cameras,Gift Card,Express,BLACKFRIDAY25,60.0,465.69,15.0,214.0,5,1979.18
+T03000026,Male,Consumer,Mobile App,PAR-01,France,Ile-de-France,Paris,Electronics,Laptops,Credit Card,Express,CORP5,39.0,1236.98,0.0,341.0,2,2473.96
+T03000027,Female,Corporate,Online,AUS-01,United States,South,Austin,Electronics,Audio,PayPal,Overnight,,27.0,124.07,0.0,189.0,1,124.07
+T03000028,Female,Consumer,Online,VAN-01,Canada,British Columbia,Vancouver,Electronics,Audio,Credit Card,Standard,,53.0,103.45,5.0,298.0,2,196.56
+T03000029,Male,Small Business,Online,CHI-01,United States,Midwest,Chicago,Furniture,Office Furniture,Gift Card,Overnight,,60.0,299.09,15.0,125.0,3,762.68
+T03000030,Male,Consumer,Online,PAR-01,France,Ile-de-France,Paris,Furniture,Office Furniture,Credit Card,Pickup,,46.0,371.13,0.0,334.0,2,742.26
+T03000031,Male,Small Business,Mobile App,PAR-01,France,Ile-de-France,Paris,Electronics,Accessories,Debit Card,Standard,VALENTINE20,60.0,63.3,15.0,98.0,2,107.61
+T03000032,Female,Corporate,Online,LA-01,United States,West,Los Angeles,Furniture,Office Furniture,Cash,Standard,,29.0,634.44,0.0,233.0,1,634.44
+T03000033,Male,Consumer,Online,NYC-01,United States,Northeast,New York,Furniture,Office Furniture,PayPal,Standard,SUMMER10,26.0,567.48,0.0,145.0,1,567.48
+T03000034,Male,Consumer,In-Store,LA-01,United States,West,Los Angeles,Furniture,Storage,Credit Card,Pickup,SAVE10,64.0,110.25,5.0,232.0,1,104.74
+T03000035,Male,Corporate,Online,TOR-01,Canada,Ontario,Toronto,Electronics,Tablets,Credit Card,Standard,,63.0,566.15,10.0,111.0,1,509.54
+T03000036,Female,Small Business,Online,LA-01,United States,West,Los Angeles,Electronics,Laptops,Apple Pay,Standard,SPRING15,47.0,1082.0,15.0,214.0,5,4598.5
+T03000037,Female,Consumer,In-Store,LON-01,United Kingdom,England,London,Electronics,Audio,Credit Card,Pickup,,46.0,103.1,15.0,111.0,1,87.64
+T03000038,Male,Returning Customer,Mobile App,NYC-01,United States,Northeast,New York,Electronics,Monitors,Credit Card,Express,,44.0,501.67,0.0,295.0,3,1505.01
+T03000039,Male,Small Business,Online,MUC-01,Germany,Bavaria,Munich,Electronics,Cameras,Apple Pay,Express,,30.0,322.09,10.0,94.0,3,869.64
+T03000040,Female,Corporate,In-Store,LA-01,United States,West,Los Angeles,Office Supplies,Printers,Credit Card,Pickup,,59.0,141.73,5.0,135.0,2,269.29
+T03000041,Male,Consumer,Online,LA-01,United States,West,Los Angeles,Electronics,Accessories,Credit Card,Standard,,40.0,62.28,0.0,11.0,2,124.56
+T03000042,Female,Returning Customer,In-Store,VAN-01,Canada,British Columbia,Vancouver,Electronics,Accessories,Credit Card,Standard,,61.0,56.34,10.0,201.0,1,50.71
+T03000043,Female,Returning Customer,In-Store,PAR-01,France,Ile-de-France,Paris,Electronics,Accessories,Credit Card,Standard,CORP5,43.0,30.85,15.0,5.0,3,78.67
+T03000044,Male,Returning Customer,Online,MUC-01,Germany,Bavaria,Munich,Electronics,Audio,Debit Card,Standard,,67.0,302.03,5.0,190.0,3,860.79
+T03000045,Female,Consumer,Online,CHI-01,United States,Midwest,Chicago,Electronics,Laptops,Debit Card,Express,,67.0,1073.24,20.0,343.0,3,2575.78
+T03000046,Female,Returning Customer,In-Store,TOR-01,Canada,Ontario,Toronto,Electronics,Accessories,Credit Card,Pickup,HALLOWEEN15,65.0,56.89,0.0,266.0,2,113.78
+T03000047,Male,Returning Customer,In-Store,NYC-01,United States,Northeast,New York,Electronics,Tablets,Credit Card,Express,,33.0,313.72,0.0,211.0,5,1568.6
+T03000048,Male,Consumer,Online,PAR-01,France,Ile-de-France,Paris,Electronics,Audio,Cash,Express,VALENTINE20,56.0,288.9,10.0,90.0,4,1040.04
+T03000049,Male,Consumer,In-Store,PAR-01,France,Ile-de-France,Paris,Furniture,Office Furniture,Cash,Standard,SAVE10,61.0,147.68,0.0,349.0,2,295.36
+T03000050,Male,Premium,Online,VAN-01,Canada,British Columbia,Vancouver,Electronics,Accessories,Debit Card,Standard,BLACKFRIDAY25,59.0,40.31,5.0,14.0,3,114.88
+T03000051,Female,Returning Customer,B2B Portal,LON-01,United Kingdom,England,London,Electronics,Accessories,Credit Card,Pickup,,69.0,80.62,5.0,81.0,1,76.59
+T03000052,Male,Consumer,Online,CHI-01,United States,Midwest,Chicago,Electronics,Cameras,Debit Card,Standard,,27.0,1242.24,0.0,39.0,5,6211.2
+T03000053,Male,Returning Customer,Online,NYC-01,United States,Northeast,New York,Electronics,Monitors,Debit Card,Express,,56.0,483.51,10.0,145.0,3,1305.48
+T03000054,Male,Consumer,Online,AUS-01,United States,South,Austin,Electronics,Accessories,Debit Card,Standard,,58.0,75.86,10.0,75.0,4,273.1
+T03000055,Male,Small Business,B2B Portal,LON-01,United Kingdom,England,London,Electronics,Accessories,Cash,Overnight,,38.0,27.13,0.0,65.0,1,27.13
+T03000056,Female,Corporate,Online,LA-01,United States,West,Los Angeles,Electronics,Accessories,Credit Card,Standard,,32.0,10.61,0.0,343.0,5,53.05
+T03000057,Male,Small Business,In-Store,MUC-01,Germany,Bavaria,Munich,Electronics,Laptops,Debit Card,Standard,HALLOWEEN15,50.0,1132.53,15.0,219.0,1,962.65
+T03000058,Female,Consumer,B2B Portal,LON-01,United Kingdom,England,London,Furniture,Office Furniture,Credit Card,Express,,32.0,125.38,20.0,288.0,2,200.61
+T03000059,Male,Consumer,B2B Portal,SYD-01,Australia,New South Wales,Sydney,Electronics,Cameras,Debit Card,Pickup,CORP5,52.0,1258.56,15.0,213.0,1,1069.78
+T03000060,Female,Consumer,Online,CHI-01,United States,Midwest,Chicago,Electronics,Accessories,PayPal,Overnight,BACK2WORK,24.0,8.67,5.0,301.0,1,8.24
+T03000061,Female,Consumer,In-Store,CHI-01,United States,Midwest,Chicago,Electronics,Laptops,PayPal,Pickup,,40.0,955.67,0.0,304.0,3,2867.01
+T03000062,Male,Consumer,In-Store,CHI-01,United States,Midwest,Chicago,Furniture,Office Furniture,Credit Card,Standard,HOLIDAY20,41.0,203.84,0.0,180.0,1,203.84
+T03000063,Male,Consumer,In-Store,CHI-01,United States,Midwest,Chicago,Electronics,Tablets,Apple Pay,Standard,,60.0,259.58,0.0,338.0,2,519.16
+T03000064,Female,Consumer,Online,LA-01,United States,West,Los Angeles,Electronics,Tablets,PayPal,Pickup,,19.0,599.35,5.0,45.0,1,569.38
+T03000065,Male,Small Business,Online,AUS-01,United States,South,Austin,Electronics,Tablets,Debit Card,Overnight,VALENTINE20,39.0,303.23,0.0,376.0,4,1212.92
+T03000066,Female,Consumer,Online,LA-01,United States,West,Los Angeles,Electronics,Laptops,Debit Card,Standard,,56.0,1759.91,0.0,188.0,1,1759.91
+T03000067,Male,Returning Customer,Online,AUS-01,United States,South,Austin,Furniture,Storage,Cash,Pickup,,46.0,155.33,0.0,66.0,2,310.66
+T03000068,Male,New Customer,In-Store,NYC-01,United States,Northeast,New York,Electronics,Accessories,Credit Card,Standard,,61.0,38.34,0.0,345.0,4,153.36
+T03000069,Female,Consumer,Online,SYD-01,Australia,New South Wales,Sydney,Electronics,Accessories,Debit Card,Standard,BLACKFRIDAY25,68.0,77.01,5.0,269.0,3,219.48
+T03000070,Male,Small Business,Online,LA-01,United States,West,Los Angeles,Furniture,Office Furniture,PayPal,Express,,62.0,536.24,10.0,206.0,3,1447.85
+T03000071,Female,Small Business,Online,CHI-01,United States,Midwest,Chicago,Electronics,Cameras,Debit Card,Express,,37.0,592.76,10.0,111.0,5,2667.42
+T03000072,Female,Consumer,Online,LON-01,United Kingdom,England,London,Electronics,Monitors,Cash,Overnight,BACK2WORK,25.0,461.95,25.0,254.0,1,346.46
+T03000073,Male,Consumer,Online,VAN-01,Canada,British Columbia,Vancouver,Electronics,Accessories,Debit Card,Express,,23.0,84.21,15.0,322.0,3,214.74
+T03000074,Male,New Customer,B2B Portal,CHI-01,United States,Midwest,Chicago,Furniture,Storage,Debit Card,Standard,SUMMER10,55.0,143.48,5.0,152.0,3,408.92
+T03000075,Male,Small Business,In-Store,NYC-01,United States,Northeast,New York,Electronics,Accessories,Credit Card,Pickup,,25.0,36.85,15.0,64.0,3,93.97
+T03000076,Male,Corporate,Online,MUC-01,Germany,Bavaria,Munich,Furniture,Office Furniture,Gift Card,Standard,,66.0,594.33,0.0,64.0,3,1782.99
+T03000077,Male,Consumer,In-Store,SYD-01,Australia,New South Wales,Sydney,Electronics,Laptops,Credit Card,Standard,,51.0,1820.01,10.0,318.0,1,1638.01
+T03000078,Male,Small Business,Online,VAN-01,Canada,British Columbia,Vancouver,Furniture,Office Furniture,PayPal,Standard,BLACKFRIDAY25,20.0,284.48,0.0,252.0,1,284.48
+T03000079,Female,Corporate,Online,PAR-01,France,Ile-de-France,Paris,Furniture,Office Furniture,Debit Card,Standard,CORP5,63.0,138.32,5.0,104.0,3,394.21
+T03000080,Female,Corporate,B2B Portal,LA-01,United States,West,Los Angeles,Furniture,Office Furniture,Gift Card,Standard,SPRING15,29.0,575.97,25.0,196.0,3,1295.93
+T03000081,Female,Consumer,Mobile App,LA-01,United States,West,Los Angeles,Electronics,Audio,Apple Pay,Standard,,75.0,224.47,5.0,71.0,1,213.25
+T03000082,Female,Small Business,In-Store,VAN-01,Canada,British Columbia,Vancouver,Electronics,Accessories,Credit Card,Standard,,33.0,27.02,5.0,141.0,1,25.67
+T03000083,Female,Consumer,Online,PAR-01,France,Ile-de-France,Paris,Electronics,Laptops,Apple Pay,Standard,,49.0,1293.7,10.0,323.0,2,2328.66
+T03000084,Non-binary,Corporate,Online,LA-01,United States,West,Los Angeles,Electronics,Accessories,Debit Card,Standard,,44.0,33.27,0.0,107.0,1,33.27
+T03000085,Female,Consumer,Online,VAN-01,Canada,British Columbia,Vancouver,Furniture,Office Furniture,Credit Card,Pickup,,38.0,604.75,15.0,385.0,3,1542.11
+T03000086,Female,Consumer,Online,CHI-01,United States,Midwest,Chicago,Electronics,Monitors,Debit Card,Pickup,,27.0,270.0,0.0,279.0,2,540.0
+T03000087,Female,Corporate,Online,PAR-01,France,Ile-de-France,Paris,Electronics,Accessories,Credit Card,Standard,VALENTINE20,21.0,24.09,0.0,27.0,4,96.36
+T03000088,Male,Small Business,Online,LON-01,United Kingdom,England,London,Electronics,Cameras,Debit Card,Express,SUMMER10,49.0,295.37,0.0,130.0,1,295.37
+T03000089,Male,Small Business,In-Store,AUS-01,United States,South,Austin,Furniture,Office Furniture,Credit Card,Pickup,SAVE10,75.0,281.81,0.0,127.0,2,563.62
+T03000090,Male,Premium,Online,LA-01,United States,West,Los Angeles,Furniture,Storage,Credit Card,Standard,BACK2WORK,37.0,208.15,20.0,232.0,1,166.52
+T03000091,Female,Consumer,Online,NYC-01,United States,Northeast,New York,Electronics,Tablets,Credit Card,Express,,35.0,402.84,0.0,399.0,3,1208.52
+T03000092,Female,Consumer,Mobile App,VAN-01,Canada,British Columbia,Vancouver,Electronics,Monitors,Debit Card,Standard,,55.0,314.06,0.0,107.0,2,628.12
+T03000093,Male,Consumer,Online,AUS-01,United States,South,Austin,Furniture,Office Furniture,Cash,Express,,75.0,634.38,5.0,75.0,1,602.66
+T03000094,Male,Consumer,Online,PAR-01,France,Ile-de-France,Paris,Electronics,Audio,Gift Card,Overnight,,48.0,36.91,10.0,302.0,5,166.1
+T03000095,Male,Consumer,Online,LON-01,United Kingdom,England,London,Furniture,Office Furniture,Credit Card,Standard,,74.0,255.24,10.0,251.0,3,689.15
+T03000096,Female,Small Business,Mobile App,TOR-01,Canada,Ontario,Toronto,Appliances,Home Office,Debit Card,Overnight,SUMMER10,57.0,218.87,0.0,153.0,2,437.74
+T03000097,Male,New Customer,In-Store,NYC-01,United States,Northeast,New York,Office Supplies,Printers,Credit Card,Express,,64.0,103.51,0.0,280.0,4,414.04
+T03000098,Female,Small Business,In-Store,LON-01,United Kingdom,England,London,Furniture,Office Furniture,Credit Card,Pickup,,32.0,609.85,15.0,194.0,2,1036.75
+T03000099,Male,Returning Customer,In-Store,NYC-01,United States,Northeast,New York,Furniture,Office Furniture,Apple Pay,Express,,50.0,557.35,0.0,354.0,5,2786.75
+T03000100,Female,Consumer,Online,NYC-01,United States,Northeast,New York,Electronics,Accessories,Credit Card,Pickup,BLACKFRIDAY25,59.0,19.73,0.0,371.0,1,19.73
+T03000101,Female,Small Business,Online,SYD-01,Australia,New South Wales,Sydney,Electronics,Audio,Cash,Standard,BLACKFRIDAY25,39.0,203.82,0.0,128.0,5,1019.1
+T03000102,Male,Returning Customer,In-Store,CHI-01,United States,Midwest,Chicago,Electronics,Monitors,PayPal,Pickup,BACK2WORK,60.0,351.09,5.0,288.0,1,333.54
+T03000103,Male,Small Business,B2B Portal,AUS-01,United States,South,Austin,Furniture,Office Furniture,Credit Card,Standard,,40.0,478.47,20.0,203.0,3,1148.33
+T03000104,Female,Corporate,Mobile App,PAR-01,France,Ile-de-France,Paris,Furniture,Office Furniture,Cash,Express,,59.0,261.83,10.0,295.0,1,235.65
+T03000105,Male,Small Business,In-Store,VAN-01,Canada,British Columbia,Vancouver,Furniture,Office Furniture,Credit Card,Express,,44.0,305.13,5.0,150.0,2,579.75
+T03000106,Female,Consumer,In-Store,LON-01,United Kingdom,England,London,Electronics,Accessories,Gift Card,Standard,,21.0,27.75,5.0,139.0,3,79.09
+T03000107,Female,Small Business,Online,CHI-01,United States,Midwest,Chicago,Electronics,Accessories,Credit Card,Standard,SUMMER10,23.0,31.94,10.0,12.0,1,28.75
+T03000108,Male,Small Business,Mobile App,CHI-01,United States,Midwest,Chicago,Electronics,Accessories,Credit Card,Pickup,CORP5,72.0,22.41,5.0,336.0,1,21.29
+T03000109,Female,Consumer,Online,LON-01,United Kingdom,England,London,Electronics,Laptops,PayPal,Pickup,BLACKFRIDAY25,54.0,1766.16,0.0,209.0,1,1766.16
+T03000110,Female,Small Business,Online,PAR-01,France,Ile-de-France,Paris,Furniture,Office Furniture,Debit Card,Express,,51.0,586.96,0.0,157.0,3,1760.88
+T03000111,Male,Corporate,In-Store,TOR-01,Canada,Ontario,Toronto,Electronics,Cameras,Credit Card,Standard,,62.0,628.02,0.0,217.0,1,628.02
+T03000112,Male,Consumer,Mobile App,VAN-01,Canada,British Columbia,Vancouver,Electronics,Accessories,Debit Card,Express,SPRING15,33.0,64.84,10.0,395.0,2,116.71
+T03000113,Female,Small Business,Mobile App,LA-01,United States,West,Los Angeles,Electronics,Cameras,Credit Card,Standard,HALLOWEEN15,39.0,764.79,5.0,333.0,2,1453.1
+T03000114,Male,Returning Customer,In-Store,SYD-01,Australia,New South Wales,Sydney,Furniture,Office Furniture,Debit Card,Express,HOLIDAY20,43.0,247.24,10.0,358.0,1,222.52
+T03000115,Male,Consumer,Online,NYC-01,United States,Northeast,New York,Electronics,Accessories,PayPal,Express,,56.0,36.67,0.0,153.0,5,183.35
+T03000116,Female,Consumer,Online,TOR-01,Canada,Ontario,Toronto,Furniture,Office Furniture,Cash,Express,,48.0,630.49,20.0,265.0,2,1008.78
+T03000117,Female,Consumer,Mobile App,MUC-01,Germany,Bavaria,Munich,Furniture,Storage,Credit Card,Standard,BLACKFRIDAY25,33.0,94.76,0.0,211.0,3,284.28
+T03000118,Male,Small Business,B2B Portal,NYC-01,United States,Northeast,New York,Electronics,Accessories,Debit Card,Standard,SAVE10,48.0,55.45,20.0,333.0,3,133.08
+T03000119,Female,Returning Customer,Online,AUS-01,United States,South,Austin,Electronics,Tablets,Apple Pay,Pickup,,39.0,911.57,5.0,293.0,4,3463.97
+T03000120,Male,Small Business,Mobile App,MUC-01,Germany,Bavaria,Munich,Furniture,Office Furniture,Debit Card,Standard,,32.0,256.65,5.0,219.0,1,243.82
+T03000121,Female,Consumer,In-Store,NYC-01,United States,Northeast,New York,Appliances,Home Office,PayPal,Pickup,,29.0,216.06,15.0,194.0,1,183.65
+T03000122,Male,Corporate,Online,CHI-01,United States,Midwest,Chicago,Electronics,Tablets,Credit Card,Standard,,33.0,329.86,5.0,294.0,2,626.73
+T03000123,Female,New Customer,In-Store,MUC-01,Germany,Bavaria,Munich,Furniture,Office Furniture,Cash,Standard,SAVE10,49.0,500.67,10.0,202.0,1,450.6
+T03000124,Female,Consumer,Online,PAR-01,France,Ile-de-France,Paris,Furniture,Office Furniture,Debit Card,Express,BLACKFRIDAY25,39.0,541.75,0.0,54.0,1,541.75
+T03000125,Male,Consumer,In-Store,TOR-01,Canada,Ontario,Toronto,Furniture,Storage,Gift Card,Express,CORP5,42.0,181.55,5.0,26.0,4,689.89
+T03000126,Male,Consumer,Online,LA-01,United States,West,Los Angeles,Electronics,Tablets,Cash,Overnight,,63.0,932.54,0.0,395.0,3,2797.62
+T03000127,Female,Corporate,In-Store,LA-01,United States,West,Los Angeles,Electronics,Laptops,Cash,Pickup,,58.0,1495.31,0.0,107.0,2,2990.62
+T03000128,Non-binary,New Customer,In-Store,LON-01,United Kingdom,England,London,Appliances,Home Office,Credit Card,Standard,SPRING15,43.0,254.76,0.0,321.0,1,254.76
+T03000129,Female,Consumer,Mobile App,LA-01,United States,West,Los Angeles,Electronics,Tablets,PayPal,Pickup,BLACKFRIDAY25,51.0,444.85,5.0,49.0,3,1267.82
+T03000130,Female,Consumer,Mobile App,LON-01,United Kingdom,England,London,Electronics,Monitors,Credit Card,Standard,,20.0,338.19,0.0,61.0,2,676.38
+T03000131,Female,Consumer,Online,SYD-01,Australia,New South Wales,Sydney,Electronics,Cameras,Credit Card,Express,,41.0,474.78,10.0,16.0,1,427.3
+T03000132,Female,Small Business,Online,PAR-01,France,Ile-de-France,Paris,Electronics,Accessories,Credit Card,Standard,BLACKFRIDAY25,44.0,14.85,0.0,100.0,5,74.25
+T03000133,Female,New Customer,B2B Portal,LON-01,United Kingdom,England,London,Furniture,Office Furniture,Debit Card,Standard,BACK2WORK,35.0,335.8,0.0,391.0,5,1679.0
+T03000134,Male,Consumer,In-Store,LA-01,United States,West,Los Angeles,Electronics,Monitors,Debit Card,Standard,,29.0,413.48,25.0,232.0,5,1550.55
+T03000135,Male,Consumer,Online,SYD-01,Australia,New South Wales,Sydney,Furniture,Storage,Gift Card,Express,,60.0,171.23,0.0,8.0,4,684.92
+T03000136,Female,Small Business,Online,AUS-01,United States,South,Austin,Electronics,Monitors,Credit Card,Express,VALENTINE20,18.0,146.46,5.0,306.0,2,278.27
+T03000137,Female,Small Business,B2B Portal,SYD-01,Australia,New South Wales,Sydney,Furniture,Office Furniture,Credit Card,Express,,74.0,617.64,0.0,373.0,2,1235.28
+T03000138,Female,Returning Customer,In-Store,PAR-01,France,Ile-de-France,Paris,Electronics,Laptops,Credit Card,Express,BACK2WORK,74.0,846.13,0.0,63.0,3,2538.39
+T03000139,Male,Consumer,Online,PAR-01,France,Ile-de-France,Paris,Electronics,Accessories,Cash,Standard,,54.0,31.96,0.0,222.0,1,31.96
+T03000140,Female,Consumer,In-Store,VAN-01,Canada,British Columbia,Vancouver,Electronics,Laptops,Debit Card,Express,,35.0,1665.38,10.0,384.0,3,4496.53
+T03000141,Male,Consumer,In-Store,TOR-01,Canada,Ontario,Toronto,Electronics,Accessories,Debit Card,Standard,,35.0,81.33,0.0,135.0,1,81.33
+T03000142,Male,Premium,In-Store,PAR-01,France,Ile-de-France,Paris,Electronics,Accessories,PayPal,Express,,49.0,68.39,15.0,141.0,1,58.13
+T03000143,Male,Returning Customer,B2B Portal,AUS-01,United States,South,Austin,Furniture,Office Furniture,PayPal,Standard,,56.0,276.38,25.0,249.0,3,621.86
+T03000144,Male,Consumer,B2B Portal,VAN-01,Canada,British Columbia,Vancouver,Electronics,Accessories,Credit Card,Express,,38.0,45.95,5.0,398.0,2,87.3
+T03000145,Male,Corporate,Online,AUS-01,United States,South,Austin,Electronics,Laptops,Credit Card,Standard,,43.0,1668.45,0.0,371.0,3,5005.35
+T03000146,Female,Consumer,Online,VAN-01,Canada,British Columbia,Vancouver,Appliances,Home Office,Debit Card,Standard,,21.0,112.18,0.0,302.0,3,336.54
+T03000147,Female,Corporate,In-Store,NYC-01,United States,Northeast,New York,Furniture,Storage,Cash,Standard,,69.0,175.93,0.0,116.0,4,703.72
+T03000148,Female,Consumer,Mobile App,AUS-01,United States,South,Austin,Furniture,Storage,Debit Card,Standard,SPRING15,70.0,171.85,0.0,196.0,3,515.55
+T03000149,Female,Corporate,In-Store,PAR-01,France,Ile-de-France,Paris,Electronics,Accessories,Credit Card,Standard,,33.0,46.43,15.0,72.0,4,157.86
+T03000150,Female,Consumer,Mobile App,SYD-01,Australia,New South Wales,Sydney,Electronics,Accessories,Debit Card,Express,,72.0,81.52,0.0,148.0,3,244.56
+T03000151,Female,Small Business,In-Store,LA-01,United States,West,Los Angeles,Electronics,Monitors,Credit Card,Pickup,SPRING15,67.0,286.12,10.0,383.0,5,1287.54
+T03000152,Male,Returning Customer,Online,MUC-01,Germany,Bavaria,Munich,Electronics,Tablets,Debit Card,Standard,,28.0,774.94,10.0,43.0,4,2789.78
+T03000153,Female,Small Business,Mobile App,CHI-01,United States,Midwest,Chicago,Electronics,Laptops,Debit Card,Standard,,26.0,1395.65,0.0,55.0,1,1395.65
+T03000154,Female,Consumer,Online,TOR-01,Canada,Ontario,Toronto,Electronics,Accessories,Apple Pay,Express,,42.0,35.16,0.0,39.0,1,35.16
+T03000155,Female,Consumer,In-Store,CHI-01,United States,Midwest,Chicago,Electronics,Tablets,Credit Card,Standard,HOLIDAY20,58.0,622.25,10.0,83.0,2,1120.05
+T03000156,Female,Consumer,Online,SYD-01,Australia,New South Wales,Sydney,Electronics,Monitors,Credit Card,Pickup,,39.0,370.3,10.0,253.0,1,333.27
+T03000157,Non-binary,Consumer,In-Store,LON-01,United Kingdom,England,London,Furniture,Office Furniture,Debit Card,Standard,SAVE10,60.0,390.62,0.0,152.0,1,390.62
+T03000158,Female,Consumer,B2B Portal,AUS-01,United States,South,Austin,Electronics,Accessories,Gift Card,Standard,SPRING15,27.0,17.08,15.0,310.0,4,58.07
+T03000159,Female,Consumer,In-Store,LA-01,United States,West,Los Angeles,Electronics,Monitors,PayPal,Standard,,71.0,516.75,0.0,241.0,1,516.75
+T03000160,Female,Small Business,Online,NYC-01,United States,Northeast,New York,Electronics,Audio,Debit Card,Standard,,56.0,310.48,0.0,363.0,1,310.48
+T03000161,Female,Consumer,In-Store,LA-01,United States,West,Los Angeles,Electronics,Accessories,Cash,Standard,MOM15,32.0,11.07,0.0,131.0,3,33.21
+T03000162,Female,Small Business,In-Store,VAN-01,Canada,British Columbia,Vancouver,Electronics,Cameras,Debit Card,Standard,,63.0,1241.49,5.0,149.0,1,1179.42
+T03000163,Female,Consumer,Online,MUC-01,Germany,Bavaria,Munich,Electronics,Accessories,Apple Pay,Pickup,BLACKFRIDAY25,41.0,51.58,0.0,18.0,1,51.58
+T03000164,Female,Consumer,Online,NYC-01,United States,Northeast,New York,Electronics,Accessories,Credit Card,Overnight,SAVE10,62.0,18.31,0.0,375.0,5,91.55
+T03000165,Female,Consumer,Online,CHI-01,United States,Midwest,Chicago,Electronics,Audio,Credit Card,Standard,SPRING15,58.0,268.86,10.0,334.0,3,725.92
+T03000166,Male,Returning Customer,In-Store,AUS-01,United States,South,Austin,Electronics,Cameras,Cash,Pickup,SAVE10,57.0,704.61,5.0,122.0,2,1338.76
+T03000167,Female,Consumer,In-Store,CHI-01,United States,Midwest,Chicago,Electronics,Accessories,Credit Card,Standard,,25.0,66.48,10.0,97.0,1,59.83
+T03000168,Male,Consumer,In-Store,CHI-01,United States,Midwest,Chicago,Furniture,Office Furniture,Cash,Express,SAVE10,19.0,553.25,10.0,376.0,1,497.92
+T03000169,Female,Returning Customer,Online,LON-01,United Kingdom,England,London,Furniture,Office Furniture,Debit Card,Standard,,58.0,391.3,5.0,208.0,5,1858.68
+T03000170,Female,Consumer,In-Store,SYD-01,Australia,New South Wales,Sydney,Electronics,Monitors,Debit Card,Standard,,31.0,158.87,0.0,367.0,3,476.61
+T03000171,Male,New Customer,Online,AUS-01,United States,South,Austin,Electronics,Tablets,Credit Card,Pickup,,21.0,825.73,10.0,129.0,1,743.16
+T03000172,Female,New Customer,Mobile App,CHI-01,United States,Midwest,Chicago,Electronics,Tablets,Cash,Pickup,,47.0,735.83,0.0,66.0,3,2207.49
+T03000173,Male,Consumer,B2B Portal,CHI-01,United States,Midwest,Chicago,Appliances,Home Office,Credit Card,Standard,SUMMER10,72.0,239.33,0.0,236.0,2,478.66
+T03000174,Male,Returning Customer,In-Store,LA-01,United States,West,Los Angeles,Office Supplies,Printers,Apple Pay,Standard,SAVE10,58.0,164.55,0.0,345.0,3,493.65
+T03000175,Male,Consumer,In-Store,NYC-01,United States,Northeast,New York,Electronics,Monitors,Cash,Pickup,,35.0,438.37,0.0,46.0,1,438.37
+T03000176,Female,Consumer,Mobile App,AUS-01,United States,South,Austin,Appliances,Home Office,Credit Card,Overnight,,40.0,230.82,0.0,282.0,1,230.82
+T03000177,Male,Consumer,Online,TOR-01,Canada,Ontario,Toronto,Electronics,Monitors,Credit Card,Express,,58.0,274.92,10.0,19.0,1,247.43
+T03000178,Male,Small Business,Mobile App,MUC-01,Germany,Bavaria,Munich,Electronics,Accessories,Cash,Pickup,,44.0,41.64,10.0,282.0,1,37.48
+T03000179,Male,New Customer,Online,TOR-01,Canada,Ontario,Toronto,Electronics,Accessories,Debit Card,Overnight,VALENTINE20,50.0,35.39,0.0,352.0,4,141.56
+T03000180,Female,Consumer,In-Store,NYC-01,United States,Northeast,New York,Furniture,Storage,Credit Card,Pickup,VALENTINE20,66.0,36.0,0.0,336.0,4,144.0
+T03000181,Male,Returning Customer,Online,VAN-01,Canada,British Columbia,Vancouver,Electronics,Laptops,Debit Card,Express,VALENTINE20,21.0,824.18,0.0,245.0,3,2472.54
+T03000182,Male,Small Business,In-Store,MUC-01,Germany,Bavaria,Munich,Electronics,Accessories,Credit Card,Standard,BACK2WORK,19.0,35.19,5.0,216.0,3,100.29
+T03000183,Female,Consumer,B2B Portal,VAN-01,Canada,British Columbia,Vancouver,Electronics,Cameras,Credit Card,Standard,BLACKFRIDAY25,69.0,363.82,5.0,56.0,1,345.63
+T03000184,Female,Premium,Online,PAR-01,France,Ile-de-France,Paris,Electronics,Laptops,Debit Card,Express,,33.0,1571.78,20.0,205.0,2,2514.85
+T03000185,Female,Returning Customer,Mobile App,VAN-01,Canada,British Columbia,Vancouver,Electronics,Accessories,Gift Card,Overnight,,65.0,43.01,0.0,371.0,4,172.04
+T03000186,Male,Consumer,In-Store,NYC-01,United States,Northeast,New York,Electronics,Accessories,Cash,Standard,,34.0,54.59,20.0,149.0,5,218.36
+T03000187,Male,New Customer,Online,NYC-01,United States,Northeast,New York,Furniture,Storage,Credit Card,Standard,SAVE10,67.0,84.81,25.0,115.0,2,127.22
+T03000188,Non-binary,Consumer,Online,NYC-01,United States,Northeast,New York,Furniture,Office Furniture,Debit Card,Standard,,75.0,291.8,0.0,346.0,3,875.4
+T03000189,Male,Consumer,Online,LA-01,United States,West,Los Angeles,Furniture,Office Furniture,Debit Card,Express,,71.0,511.9,10.0,216.0,5,2303.55
+T03000190,Male,Consumer,Online,LA-01,United States,West,Los Angeles,Furniture,Office Furniture,Apple Pay,Standard,,31.0,353.1,15.0,360.0,5,1500.68
+T03000191,Male,New Customer,In-Store,LA-01,United States,West,Los Angeles,Furniture,Office Furniture,Credit Card,Pickup,,48.0,424.05,10.0,21.0,1,381.65
+T03000192,Male,Consumer,Online,PAR-01,France,Ile-de-France,Paris,Furniture,Office Furniture,Debit Card,Standard,BACK2WORK,20.0,326.7,0.0,68.0,3,980.1
+T03000193,Male,New Customer,In-Store,NYC-01,United States,Northeast,New York,Electronics,Audio,Gift Card,Express,,33.0,193.75,5.0,272.0,2,368.12
+T03000194,Male,Small Business,B2B Portal,CHI-01,United States,Midwest,Chicago,Furniture,Office Furniture,Credit Card,Express,,42.0,592.52,15.0,310.0,2,1007.28
+T03000195,Female,Consumer,B2B Portal,LA-01,United States,West,Los Angeles,Electronics,Accessories,Credit Card,Standard,MOM15,20.0,29.93,0.0,389.0,2,59.86
+T03000196,Male,Small Business,Mobile App,CHI-01,United States,Midwest,Chicago,Electronics,Tablets,Debit Card,Standard,SAVE10,55.0,613.34,5.0,113.0,1,582.67
+T03000197,Female,Small Business,Mobile App,NYC-01,United States,Northeast,New York,Furniture,Office Furniture,Credit Card,Standard,BLACKFRIDAY25,29.0,474.85,0.0,107.0,1,474.85
+T03000198,Male,Small Business,Online,LON-01,United Kingdom,England,London,Electronics,Tablets,Gift Card,Pickup,HOLIDAY20,26.0,310.75,15.0,77.0,3,792.41
+T03000199,Male,Returning Customer,B2B Portal,SYD-01,Australia,New South Wales,Sydney,Furniture,Storage,Credit Card,Standard,,55.0,203.35,10.0,298.0,3,549.04
+T03000200,Female,Returning Customer,Online,PAR-01,France,Ile-de-France,Paris,Electronics,Cameras,Credit Card,Standard,MOM15,66.0,773.7,0.0,82.0,4,3094.8
