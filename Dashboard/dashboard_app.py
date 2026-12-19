@@ -36,7 +36,8 @@ def load_data(path) -> pd.DataFrame:
     df["Inventory_Level"] = df["Inventory_Level"].fillna(df["Inventory_Level"].median())
     df=df[df['Discount_Percentage']<=100]
 
-    for col in ["Customer_Gender", "Payment_Method"]:
+
+    for col in ["Payment_Method"]:
      df[col] = df[col].fillna("Unknown")
 
     return df
@@ -424,6 +425,7 @@ with prediction_tab:
         """Input columns the pipeline was trained on (read from the model itself)."""
         if hasattr(model, "feature_names_in_"):
             return list(model.feature_names_in_)
+        
         return list(model.named_steps["preprocessor"].feature_names_in_)
 
 
@@ -469,7 +471,7 @@ with prediction_tab:
             raise ValueError("Missing required columns: " + ", ".join(missing))
 
         X = prepare_features(df, features)
-        usable = X.notna().all(axis=1)          # rows we can still not score (e.g. no Unit_Price) are skipped
+        usable = X.notna().all(axis=1)       
         preds = model.predict(X[usable])
 
         if "Transaction_ID" in raw.columns:
