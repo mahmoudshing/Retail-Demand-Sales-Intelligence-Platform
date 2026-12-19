@@ -1,5 +1,6 @@
 # Retail-Demand-Sales-Intelligence-Platform
 # 🛍️ Retail Sales Intelligence & Demand Forecasting Platform
+# infographic link : https://drive.google.com/drive/folders/1c5pEeN_IQrapvEfxA1A5YaV6P5sznT_Z
 
 ## 📌 Project Overview
 
